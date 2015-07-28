@@ -1,4 +1,4 @@
-1. Maven Template
+###1. Maven Template
 Generate a quick start Java project structure with Maven command “mvn archetype:generate“, select template 18 for a simple Java web project template.
 ```
 Define value for groupId: : com.sidlors.struts1
@@ -14,7 +14,8 @@ Define value for package:  com.sidlors.struts1: :
 [INFO] ------------------------------------------------------------------------
 ```
 
-2. pom.xml file configuration
+###2. pom.xml file configuration
+
 Add the Struts dependencies in pom.xml. In Struts 1.x, you need the struts-core.jar for core module and struts-taglib.jar for tag library.
 
 ```xml
@@ -73,7 +74,7 @@ Add the Struts dependencies in pom.xml. In Struts 1.x, you need the struts-core.
 </project>
 ```
 
-4. Action Form
+###4. Action Form
 Create a Struts Action Form to hold the “hello world” data later.
 
 ```java
@@ -103,7 +104,7 @@ public class HelloWorldAction extends Action{
 }
 ```
 
-5. Action (Controller)
+###5. Action (Controller)
 Create a Struts Action (Action Controller) file to control how Struts will forward the request, just override the execute() method with your own logic here.
 
 ```java
@@ -126,7 +127,7 @@ public class HelloWorldForm extends ActionForm{
 }
 ```
 
-6. JSP view page HelloWorld.jsp
+###6. JSP view page HelloWorld.jsp
 
 Create a JSP page and access the Action Form object via Struts tag library and print it’s message property.
 
@@ -143,7 +144,8 @@ Create a JSP page and access the Action Form object via Struts tag library and p
 </html>
 ```
 
-7. struts-config.xml
+###7. struts-config.xml
+
 Create a struts-config.xml file for the Struts configuration details, and put it into the WEB-INF folder.
 
 ```xml
@@ -173,7 +175,7 @@ Create a struts-config.xml file for the Struts configuration details, and put it
 
 Define a form bean named “helloWorldForm” and action controller mapping “HelloWorldAction“, match the /helloWorld web path to HelloWorldAction. It’s means all the request from /helloWorld web path will redirect to HelloWorldAction. The “name” attribute is use to define which action form will pass to this HelloWorldAction.
 
-8. The Web Application Deployment Descriptor
+###8. The Web Application Deployment Descriptor
 
 In web.xml file, configure the Struts ActionServlet instance and map it with url-pattern “*.do”, so that the container is aware of all the “*.do” pattern will redirect to Struts ActionServlet.
 
@@ -213,7 +215,7 @@ In web.xml file, configure the Struts ActionServlet instance and map it with url
 </web-app>
 ```
 
-10. Run it
+###10. Run it
 
 In Eclipse IDE, create a new server plugin and start it. You can access this example in the following URL.
 
