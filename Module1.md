@@ -1,8 +1,12 @@
 #Componentes de Struts
 
+Struts se compone principalmente de los siguientes componentes
+
 * Archivos de Configuración
 * El API de Struts
 * Librerias de acciones JSP
+
+###Archivos de Configuracion
 
 El archivo de configuracion de struts y a su vez el mas importante es **struts-config.xml** ejemplo de este archivo
 
