@@ -74,8 +74,9 @@ Add the Struts dependencies in pom.xml. In Struts 1.x, you need the struts-core.
 </project>
 ```
 
-###4. Action Form
-Create a Struts Action Form to hold the “hello world” data later.
+###4. Action (Controller)
+Create a Struts Action (Action Controller) file to control how Struts will forward the request, just override the execute() method with your own logic here.
+
 
 ```java
 package mx.sidlors.struts1.common.action;
@@ -104,8 +105,8 @@ public class HelloWorldAction extends Action{
 }
 ```
 
-###5. Action (Controller)
-Create a Struts Action (Action Controller) file to control how Struts will forward the request, just override the execute() method with your own logic here.
+###5. Action Form
+Create a Struts Action Form to hold the “hello world” data later.
 
 ```java
 package mx.sidlors.struts1.common.form;
